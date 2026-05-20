@@ -1,0 +1,12 @@
+/* cards.css – reusable card styles */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  padding: 1.8rem;
+  transition: border-color .25s, transform .25s;
+}
+.card:hover {
+  border-color: rgba(201,168,76,.25);
+  transform: translateY(-3px);
+}

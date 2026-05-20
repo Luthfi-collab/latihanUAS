@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universitas – Penerimaan & Pendaftaran Mahasiswa</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/timeline.css" />
+  <link rel="stylesheet" href="css/cards.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ──────────────────────────────────────────── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-icon">⬡</span>
+        <span class="logo-text">UniAdmissions</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#alur">Alur Penerimaan</a></li>
+        <li><a href="#langkah">Langkah Detail</a></li>
+        <li><a href="#kontak" class="btn-nav">Daftar Sekarang</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── HERO ─────────────────────────────────────────────── -->
+  <header class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb orb-1"></div>
+    <div class="hero-orb orb-2"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Penerimaan Mahasiswa Baru 2025 / 2026</p>
+      <h1 class="hero-title reveal">
+        Mulai Perjalanan<br/>
+        <em>Akademikmu</em><br/>
+        Bersama Kami
+      </h1>
+      <p class="hero-sub reveal">
+        Ikuti proses penerimaan yang transparan, terstruktur, dan dirancang<br/>
+        untuk menemukan calon mahasiswa terbaik bangsa.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#alur" class="btn-primary">Lihat Alur Pendaftaran</a>
+        <a href="#langkah" class="btn-ghost">Pelajari Detail →</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </header>
+
+  <!-- ── ALUR OVERVIEW ────────────────────────────────────── -->
+  <section class="overview" id="alur">
+    <div class="section-label reveal">Alur Singkat</div>
+    <h2 class="section-title reveal">7 Tahap Penerimaan</h2>
+    <p class="section-sub reveal">Dari pendaftaran online hingga OSPEK, setiap tahap dirancang dengan jelas dan terukur.</p>
+
+    <div class="steps-ribbon reveal">
+      <!-- filled by js/steps.js -->
+    </div>
+  </section>
+
+  <!-- ── TIMELINE DETAIL ──────────────────────────────────── -->
+  <section class="timeline-section" id="langkah">
+    <div class="tl-header">
+      <div class="section-label reveal">Langkah Detail</div>
+      <h2 class="section-title reveal">Proses Lengkap<br/>Penerimaan Mahasiswa</h2>
+    </div>
+    <div class="timeline" id="timeline">
+      <!-- filled by js/timeline.js -->
+    </div>
+  </section>
+
+  <!-- ── CTA BANNER ────────────────────────────────────────── -->
+  <section class="cta-banner" id="kontak">
+    <div class="cta-inner reveal">
+      <h2 class="cta-title">Siap Bergabung?</h2>
+      <p class="cta-sub">Pendaftaran gelombang pertama dibuka mulai <strong>1 Juli 2025</strong>. Jangan lewatkan kesempatanmu!</p>
+      <a href="#" class="btn-primary btn-large">Daftar Online Sekarang</a>
+    </div>
+    <div class="cta-orb"></div>
+  </section>
+
+  <!-- ── FOOTER ────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">⬡</span>
+        <span class="logo-text">UniAdmissions</span>
+      </div>
+      <p class="footer-copy">© 2025 Universitas. Seluruh hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/steps.js"></script>
+  <script src="js/timeline.js"></script>
+  <script src="js/scroll.js"></script>
+  <script src="js/navbar.js"></script>
+</body>
+</html>

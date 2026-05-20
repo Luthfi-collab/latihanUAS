@@ -1,0 +1,36 @@
+/* variables.css – design tokens */
+:root {
+  /* Palette */
+  --bg:          #05060f;
+  --bg-card:     #0d0f1e;
+  --bg-glass:    rgba(255,255,255,0.04);
+  --border:      rgba(255,255,255,0.08);
+
+  --gold:        #c9a84c;
+  --gold-light:  #f0d080;
+  --teal:        #1fb8a8;
+  --teal-dim:    rgba(31,184,168,0.15);
+  --blue-mid:    #1a5cff;
+  --blue-dim:    rgba(26,92,255,0.12);
+
+  --text:        #e8eaf0;
+  --text-muted:  #6e7490;
+  --text-dim:    #3a3d52;
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body:    'DM Sans', sans-serif;
+
+  /* Spacing */
+  --max-w:  1200px;
+  --gutter: clamp(1.5rem, 5vw, 4rem);
+
+  /* Radii */
+  --r-sm:  8px;
+  --r-md:  16px;
+  --r-lg:  28px;
+
+  /* Shadows */
+  --shadow-gold: 0 0 40px rgba(201,168,76,0.25);
+  --shadow-teal: 0 0 40px rgba(31,184,168,0.2);
+}

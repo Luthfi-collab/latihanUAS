@@ -1,0 +1,36 @@
+/* animations.css – reveal on scroll & misc */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .65s ease, transform .65s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Staggered children */
+.steps-ribbon .step-chip {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity .5s ease, transform .5s ease;
+}
+.steps-ribbon.visible .step-chip { opacity: 1; transform: none; }
+.steps-ribbon.visible .step-chip:nth-child(1) { transition-delay: .05s; }
+.steps-ribbon.visible .step-chip:nth-child(2) { transition-delay: .10s; }
+.steps-ribbon.visible .step-chip:nth-child(3) { transition-delay: .15s; }
+.steps-ribbon.visible .step-chip:nth-child(4) { transition-delay: .20s; }
+.steps-ribbon.visible .step-chip:nth-child(5) { transition-delay: .25s; }
+.steps-ribbon.visible .step-chip:nth-child(6) { transition-delay: .30s; }
+.steps-ribbon.visible .step-chip:nth-child(7) { transition-delay: .35s; }
+
+/* Timeline items */
+.tl-item {
+  opacity: 0;
+  transform: translateX(-24px);
+  transition: opacity .6s ease, transform .6s ease;
+}
+.tl-item.visible {
+  opacity: 1;
+  transform: none;
+}

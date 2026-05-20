@@ -1,0 +1,146 @@
+/* layout.css – shared section layout */
+.section-label {
+  font-family: var(--font-body);
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1rem;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  line-height: 1.1;
+  color: var(--text);
+  margin-bottom: 1rem;
+}
+
+.section-title em {
+  font-style: italic;
+  color: var(--gold);
+}
+
+.section-sub {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  max-width: 560px;
+}
+
+/* ── Overview ── */
+.overview {
+  padding: clamp(4rem, 8vw, 8rem) var(--gutter);
+  max-width: var(--max-w);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.overview .section-sub { margin: 0 auto 3.5rem; }
+
+/* ── Timeline Section ── */
+.timeline-section {
+  padding: clamp(4rem, 8vw, 8rem) var(--gutter);
+  max-width: var(--max-w);
+  margin: 0 auto;
+}
+
+.tl-header { margin-bottom: 4rem; }
+
+/* ── CTA Banner ── */
+.cta-banner {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0a0d20 0%, #0f1630 100%);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: clamp(4rem, 8vw, 7rem) var(--gutter);
+  text-align: center;
+}
+
+.cta-inner { position: relative; z-index: 2; }
+
+.cta-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: 900;
+  color: var(--text);
+  margin-bottom: 1rem;
+}
+
+.cta-sub {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  margin-bottom: 2.5rem;
+  line-height: 1.7;
+}
+
+.cta-sub strong { color: var(--gold); }
+
+.cta-orb {
+  position: absolute;
+  width: 600px; height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201,168,76,0.12) 0%, transparent 70%);
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+/* ── Footer ── */
+.footer {
+  background: #030408;
+  padding: 2rem var(--gutter);
+  border-top: 1px solid var(--border);
+}
+
+.footer-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.footer-copy {
+  color: var(--text-dim);
+  font-size: .85rem;
+}
+
+/* ── Shared Buttons ── */
+.btn-primary {
+  display: inline-block;
+  padding: .85rem 2rem;
+  background: var(--gold);
+  color: #05060f;
+  font-weight: 700;
+  font-size: .95rem;
+  letter-spacing: .02em;
+  border-radius: var(--r-sm);
+  transition: background .25s, transform .2s, box-shadow .25s;
+}
+.btn-primary:hover {
+  background: var(--gold-light);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-gold);
+}
+
+.btn-primary.btn-large { padding: 1.1rem 2.8rem; font-size: 1.05rem; }
+
+.btn-ghost {
+  display: inline-block;
+  padding: .85rem 1.5rem;
+  color: var(--text-muted);
+  font-size: .95rem;
+  font-weight: 500;
+  transition: color .2s;
+}
+.btn-ghost:hover { color: var(--text); }
+
+/* ── Logo ── */
+.logo-icon { color: var(--gold); font-size: 1.3rem; margin-right: .4rem; }
+.logo-text  { font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text); }
